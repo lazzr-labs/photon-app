@@ -9,7 +9,8 @@
     brew install git
     brew install asdf
     brew install watchman
-    brew install git-flow-avh
+    brew install git-flow-next
+    brew install cameroncooke/axe/axe
 
 ## ASDF
 
@@ -17,8 +18,8 @@
 
     asdf plugin add nodejs
 
-    asdf install nodejs 22.18.0
-    asdf set nodejs 22.18.0
+    asdf install nodejs 24.22.3
+    asdf set nodejs 24.22.3
     asdf reshim nodejs
 
 **commands**

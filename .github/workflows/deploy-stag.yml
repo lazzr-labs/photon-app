@@ -14,7 +14,7 @@ jobs:
       - name: NodeJS Install
         uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version-file: .tool-versions
 
       - name: NPM Install
         run: |
